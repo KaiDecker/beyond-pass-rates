@@ -1,0 +1,45 @@
+{
+  "paper": "https://arxiv.org/abs/2603.24755v2",
+  "competition_runner": "https://github.com/SprocketLab/slop-code-bench/tree/af5a9cbc311605b5cceb80200ca9832bdff2d7b1",
+  "historical_rules": "https://github.com/SprocketLab/slop-code-bench/blob/21dd1f58f408cd89b7acccdf5db969905aece51b/configs/slop_rules.yaml",
+  "historical_rules_sha256": "20ae375c74d47bc31b3c170da5cc68e6fa2e84d29d39b4139d2faf91c5110599",
+  "checkpoint_problems": "https://github.com/gabeorlanski/scb-problems/tree/9cd9ca3a51c3d3e2a99d2488a25baf73a2204451",
+  "checkpoint_image_id": "sha256:22404e82bc716a4993d0af6dc363c6921b83772e0549e645f752ea26fd66818f",
+  "checkpoint_source_sha256": {
+    "1": {
+      "l2m.py": "d33b340eb629e6f96f5ee73438a5a046bbf6bfba0486a6cb125b538243eb9a9c",
+      "requirements.txt": "c7d402576511073ed4fcf076c77ffa6b3be124e0a2ef996d2da1cd3b02fbe541"
+    },
+    "2": {
+      "l2m.py": "937fed9fd55827fb15b7cd2b2c94c45d62e851c20dfaf57b8ee449940133a9ae",
+      "requirements.txt": "c7d402576511073ed4fcf076c77ffa6b3be124e0a2ef996d2da1cd3b02fbe541"
+    },
+    "3": {
+      "l2m.py": "5824ee8053df28024a4269a4b0d352ceb2429c18770342e52ee1016964ea49f5",
+      "requirements.txt": "c7d402576511073ed4fcf076c77ffa6b3be124e0a2ef996d2da1cd3b02fbe541"
+    },
+    "4": {
+      "l2m.py": "d4a92251ca7c0755b816009e22820d7c465a630cc59ee0fbfc67746bc21029a9",
+      "requirements.txt": "c7d402576511073ed4fcf076c77ffa6b3be124e0a2ef996d2da1cd3b02fbe541"
+    },
+    "5": {
+      "l2m.py": "5b38cbf69e84e8335ef514c7f38a7e582e7866428185d18187677b62e54e427e",
+      "requirements.txt": "c7d402576511073ed4fcf076c77ffa6b3be124e0a2ef996d2da1cd3b02fbe541"
+    }
+  },
+  "agent_archive_origin": "https://github.com/Dongximing/slop-code-bench",
+  "agent_current_revision": "d419d4d12d82105196570952b887196e95f92cca",
+  "agent_current_archive_sha256": "b2e050c9c46c521a2c1da48cdbd77adc18259b1ad4edcc040278c2bcd8d3172f",
+  "agent_reconstructed_archive_sha256": "e47e64aac37e5c8f76a675c7bea7512ebc7f2492e90b66539dc7173c25e15f3b",
+  "public_orz_archive": "https://github.com/user-attachments/files/33158721/slopcodebench-orz-attachments-2026-10-07.zip",
+  "local_logs_sha256": {
+    "download.log": "c35e7705f4bf6d0804a0470348f544fd82ab3e5910424e1f11e4aad3f9247d5e",
+    "human-queue.log": "6c26bd2baf8c405d0b2c3a33c68bc2a749dc75609f0aa149ec80515d1f9e92c2",
+    "human-queue-recovered.log": "b70956c1245caf6edd14d67fb70ca5479cba89ccb2021a5aa3db8d00f456831e",
+    "human-queue-recovered-2.log": "31673f7d4042111f5c0c09282cc9eda04526f87f99f42eddd486598df91ccf02",
+    "human-queue-continued.log": "e00102efd59951514643a4d7cd32734ee9745ba6d4be7ac5c46926af27498be2",
+    "agent-queue.log": "310f11c78eeb34cb866aa8954ae2e6a4a74981afafc3a6c40fb1aa32f54976e4",
+    "agent-queue-continued.log": "1034cf2adfa8d055b4b509b2ce4b13d66916cb9812ce4dcf8f30fd3cfe56bfca",
+    "audit/paired-run.log": "01a4bc45b08d561cc5b05fe8939353880f2127e697fea9298c15b95724b60d85"
+  }
+}
