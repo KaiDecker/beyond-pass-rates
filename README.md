@@ -19,6 +19,12 @@ Beyond Pass Rates compares two scoring rule sets on the same Python source and l
 - **Failure attribution.** Browse 1,345 test outcomes and 120 patch comparisons. Root-cause labels come from manually verified source interventions on one trajectory.
 - **Reproducible evidence.** Recompute the published audit summaries from 896 per-sample scores and trace the results to fixed input hashes.
 
+## Why I chose this concept
+
+I chose verbosity because it is the part of AI code quality that gets excused most easily: "it is longer, but it works." Length alone is not a defect, since readability, naming and dead branches matter more than line count. What confused me was quantification - what counts as verbose, and where does defensive coding become bloat? I opened the Explainer myself and clicked through the rule switch, the interaction matrix and the side-by-side patches, which taught me that a line count is hard to interpret unless you know which structural rule produced the score. I want readers to leave able to separate functional correctness from code quality.
+
+[Interactive Research Explainer](https://huggingface.co/spaces/KaiDecker/slopcodebench-reproduction)
+
 ## Run locally
 
 From this directory, create and activate a Python 3.13 environment, then run:
