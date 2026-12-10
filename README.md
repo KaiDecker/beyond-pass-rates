@@ -15,6 +15,17 @@ app_file: app.py
 
 Beyond Pass Rates compares two scoring rule sets on the same Python source and lets researchers review the evidence behind the SlopCodeBench Table 2 audit. The reported verdict is **Inconclusive**. See the [research report](REPORT.md) for the study design, results, and limits.
 
+The official paper is [SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks](https://arxiv.org/abs/2603.24755v2), arXiv 2603.24755 v2. The claim audited here is Table 2, page 8.
+
+## Table 2 results · Inconclusive
+
+| Metric | Paper human | Audit human (473 substitutes) | Paper agent | Audit agent (423 rescored) |
+| --- | ---: | ---: | ---: | ---: |
+| Verbosity | 0.190 ± 0.110 | 0.254 ± 0.122 | 0.440 ± 0.180 | 0.436 ± 0.195 |
+| Structural erosion | 0.340 ± 0.220 | 0.428 ± 0.222 | 0.680 ± 0.200 | 0.660 ± 0.211 |
+
+The human cohort is a substitute panel. The rescore covers 423 recovered agent snapshots, with two inputs that could not be scored. The original paper sample lists and scoring configuration could not be recovered, so this is not a full exact reproduction. The 646 published scores are summarized separately and may overlap with resampled agent sources. The verdict remains **Inconclusive**.
+
 - **Metric reliability.** Run 137 and 197 AST-Grep rules through the same scoring engine and inspect the difference in counted lines.
 - **Failure attribution.** Browse 1,345 test outcomes and 120 patch comparisons. Root-cause labels come from manually verified source interventions on one trajectory.
 - **Reproducible evidence.** Recompute the published audit summaries from 896 per-sample scores and trace the results to fixed input hashes.
